@@ -42,4 +42,5 @@ Images are sent in two waves through Einstein Vision. The first looks at celesti
 
 If Einstein Vision detects a potential threat, a Zapier task is fired that integrates with Twilio to send out an SMS with the screenshot to a set of predefined users--"Earth Defense Generals", who provide a human checkstep before notifying governmental bodies of the potential threat.
 
-
+# This project can also be done with an Arduino 101!
+![](https://raw.githubusercontent.com/earthdefensenetwork/raspi0w-camera/master/screenshots/Arduino%20Cam.png)
