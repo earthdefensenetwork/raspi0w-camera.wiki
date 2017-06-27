@@ -11,6 +11,8 @@ This impact was relatively small, because the asteroid was relatively small--onl
 
 The Chelyabinsk meteor was not an anomaly. Asteroids like it--and many much larger--pass scarily close to the Earth almost every day. Some of them are known, and their trajectories are mapped. The vast majority are undetected until they pass, and some are not detected until after they're already moving away from us.
 
+![](https://raw.githubusercontent.com/earthdefensenetwork/raspi0w-camera/master/screenshots/Asteroids%20Buzz%20Earth.jpg)
+
 > "In cosmic terms [these asteroids are close enough to be] the equivalent of a bullet passing through one's sleeve without touching the arm."
 
 # The Solution
@@ -27,9 +29,14 @@ What we need is a simple tool that can aggregate data from even a fraction of th
 The Earth Defense System.
 
 # How it Works
+
 Earth Defense Force volunteers around the world purchase the Raspberry Pi Zero W and camera (less than $30 with a battery), set it up on their home Wifi, and follow the instructions to set up automated uploads to the Salesforce sandbox. They can then attach the camera to their telescope, ideally wired to power, but supported by battery if necessary.
 
+![](https://raw.githubusercontent.com/earthdefensenetwork/raspi0w-camera/master/screenshots/Raspberry-Pi-telescope-camera.jpg)
+
 Photos are aggregated in the Salesforce sandbox. There are fields to capture metadata like time (stamped as the file is uploaded) orientation and location (which are populated later by Einstein Vision) and potential threat checkbox (ticked by Einstein Vision in the second round of processing.
+
+![](https://raw.githubusercontent.com/earthdefensenetwork/raspi0w-camera/master/screenshots/Pic%202.jpg)
 
 Images are sent in two waves through Einstein Vision. The first looks at celestial bodies to determine the orientation and location of the image. The second examines the picture for signs of potential threats. Data is written back down to the Salesforce sandbox via the API.
 
